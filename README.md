@@ -1,2 +1,2 @@
 # studious-notes
-私人笔记
+勤学笔记
